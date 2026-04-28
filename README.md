@@ -22,7 +22,7 @@ A simple Chrome Extension that automates VTU online lectures — no more manual 
 You can either:
 
 Option A: Clone using Git  
-git clone https://github.com/YOUR_USERNAME/vtu-auto-lecture-player.git  
+git clone : https://github.com/Mokshith1506/vtu-auto-lecture-player
 
 Option B: Download ZIP  
 - Click Code → Download ZIP  
